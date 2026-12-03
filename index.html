@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>위고비·마운자로 스케줄 &amp; 비용 자동 계산기 | 약사 가이드</title>
 <meta name="description" content="위고비, 마운자로 첫 주사일과 목표 기간을 입력하면 표준 증량 스케줄, 주사 부위 로테이션, 총 예상 비용을 자동으로 계산해 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="위고비·마운자로 스케줄 &amp; 비용 계산기 | 약사 가이드">
+<meta property="og:description" content="첫 주사일과 목표 기간만 입력하면 표준 증량 스케줄, 주사 부위 로테이션, 총 예상 비용이 바로 계산됩니다.">
+<meta property="og:url" content="https://moodblanc.github.io/glp1-calculator/">
+<meta property="og:site_name" content="위고비·마운자로 계산기">
+<meta property="og:locale" content="ko_KR">
 <style>
   :root {
     --bg: #f8fafc;
@@ -174,15 +180,30 @@
     white-space: nowrap;
   }
   .pill.newpen { background: var(--warn-soft); color: var(--warn); }
-  .cta-box {
+  .shop-box {
     margin-top: 16px;
     padding: 16px;
     border-radius: 14px;
-    background: var(--accent-soft);
-    border: 1px dashed var(--accent);
+    border: 1px solid var(--border);
+    background: var(--bg);
   }
-  .cta-box p { margin: 0 0 10px; font-size: 13px; }
-  .cta-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .shop-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+  }
+  .shop-box h3 { font-size: 15px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .shop-box .shop-desc { margin: 0 0 14px; font-size: 13px; }
+  .shop-box .shop-desc strong { font-weight: 700; }
+  .shop-box .btn { display: block; text-align: center; }
+  .shop-fine { margin: 12px 0 0; font-size: 11px; line-height: 1.5; color: var(--muted); }
+  .shop-fine + .shop-fine { margin-top: 6px; }
   .btn {
     display: inline-block;
     padding: 10px 16px;
@@ -250,15 +271,23 @@
 
       <div class="list" id="scheduleList"></div>
 
-      <div class="cta-box">
-        <p><strong>📄 약사가 정리한 부작용 대처 &amp; 병용 금기 가이드</strong><br>
-        울렁거림·변비 대처법, 같이 먹으면 주의할 약·영양제 체크리스트를 한 번에 모아두었습니다.</p>
-        <div class="cta-actions">
-          <!-- 아래 # 에 실제 크몽/스마트스토어/노션/블로그 링크를 넣으세요 -->
-          <a class="btn btn-primary" href="#guide-link">가이드북 &amp; 노션 트래커 받기</a>
-          <a class="btn btn-ghost" href="#blog-link">블로그 본문으로 돌아가기</a>
-        </div>
-      </div>
+      <section class="shop-box" aria-labelledby="shopTitle">
+        <span class="shop-tag">쿠팡 추천</span>
+        <h3 id="shopTitle">식사·체중 관리하며 함께 챙기는 베르베린</h3>
+        <p class="shop-desc">
+          주사를 시작하고 식사량·체중 관리에 신경 쓰시는 분들이 자주 찾는
+          <strong>멜로우네이쳐 베르베린 인슐라 밸런스 99</strong>(180정)입니다.
+          꾸준히 챙기기 좋은 건강기능식품이에요.
+        </p>
+        <a class="btn btn-primary" href="https://link.coupang.com/a/jaPlmXBf9U" target="_blank" rel="noopener noreferrer">쿠팡에서 제품 보기</a>
+        <p class="shop-fine">
+          건강기능식품은 의약품이 아니며, 질병의 예방·치료를 위한 것이 아닙니다.
+          복용 중인 약이 있거나 임신·수유 중이라면 드시기 전에 의사·약사와 상담하세요.
+        </p>
+        <p class="shop-fine">
+          이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+        </p>
+      </section>
     </section>
   </div>
 </div>
